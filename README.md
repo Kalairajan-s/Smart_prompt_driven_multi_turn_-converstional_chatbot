@@ -124,3 +124,8 @@ This project provides a complete, practical implementation of **Prompt Engineeri
 ---
 # Author
 Nischal Aremanda
+
+## Improvements
+
+- Improved project documentation.
+- Added setup guidance for contributors.
